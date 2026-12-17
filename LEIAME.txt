@@ -1,0 +1,21 @@
+gsp_path - plugin de caminhos (nodes do GTA SA) para open.mp
+
+COMPILAR (Windows, PowerShell, dentro desta pasta):
+    powershell -ExecutionPolicy Bypass -File .\build.ps1
+Precisa de um g++ de 32 bits (MinGW-w64 i686) no PATH. Gera gsp_path.dll aqui mesmo.
+
+USAR NO SERVIDOR:
+  1. Copie gsp_path.dll para a pasta plugins\ do servidor.
+  2. No config.json, em "pawn", adicione "gsp_path" em "legacy_plugins".
+  3. Coloque os nodes<N>.txt (gerados pelo convert_paths.js) em scriptfiles\path_data\.
+  4. Copie pawn\gsp_path.inc para a pasta de includes e compile pawn\gsp_test.pwn.
+
+Pasta sdk\ = headers padrao de plugins SA-MP (amx.h, plugincommon.h, amxplugin.cpp).
+
+CONVERTER OS DADOS DO JOGO (tools\):
+  node tools\convert_dat.js "C:\Games\GTA San Andreas\data\Paths" .\path_data
+    Le direto os NODES0.DAT ... NODES63.DAT da SUA copia do GTA SA e gera os nodes<N>.txt.
+    Valida o layout e aborta com mensagem clara se algo nao bater (--force ignora as validacoes).
+  tools\convert_paths.js: alternativa, se voce ja tiver os nodes em .json.
+
+Os arquivos NODES*.DAT e os .txt gerados sao dados do jogo (copyright Rockstar): nao redistribua.
