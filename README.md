@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GSP Path - caminhos do GTA San Andreas para open.mp
 
 O GSP Path é um plugin de 32 bits para open.mp que carrega os nodes de caminho do
@@ -587,3 +588,6 @@ você. Não inclua:
 - arquivos `nodes*.txt` gerados a partir deles;
 - JSONs extraídos diretamente desses dados;
 - qualquer arquivo do jogo protegido por direitos autorais.
+=======
+# OpenNPCs
+>>>>>>> 4af0659f711d20d52ab106c2aa550a615d83288c
